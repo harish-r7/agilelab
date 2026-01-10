@@ -1,7 +1,7 @@
 # Simple Calculator (Jenkins-friendly)
 
 import sys
-
+print("hello harish")
 # Expecting: python calculator.py <num1> <num2> <operator>
 if len(sys.argv) != 4:
     print("Usage: python calculator.py <num1> <num2> <operator>")
