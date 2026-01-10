@@ -1,15 +1,19 @@
-# Simple Calculator
+# Simple Calculator (Jenkins-friendly)
 
-num1 = float(input("Enter first number: "))
-num2 = float(input("Enter second number: "))
+import sys
 
-print("Choose operation:")
-print("+  Addition")
-print("-  Subtraction")
-print("*  Multiplication")
-print("/  Division")
+# Expecting: python calculator.py <num1> <num2> <operator>
+if len(sys.argv) != 4:
+    print("Usage: python calculator.py <num1> <num2> <operator>")
+    sys.exit(1)
 
-op = input("Enter operator: ")
+try:
+    num1 = float(sys.argv[1])
+    num2 = float(sys.argv[2])
+    op = sys.argv[3]
+except ValueError:
+    print("Error: Numbers must be valid floats")
+    sys.exit(1)
 
 if op == "+":
     print("Result =", num1 + num2)
