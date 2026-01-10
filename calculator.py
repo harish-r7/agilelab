@@ -16,7 +16,7 @@ except ValueError:
     sys.exit(1)
 
 if op == "+":
-    print("Result =", num1 + num2)
+    print("Result of the operation is =", num1 + num2)
 
 elif op == "-":
     print("Result =", num1 - num2)
