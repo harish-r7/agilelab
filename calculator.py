@@ -16,6 +16,7 @@ except ValueError:
     sys.exit(1)
 
 if op == "+":
+    print("new addition feature added")
     print("Result of the operation is =", num1 + num2)
 
 elif op == "-":
